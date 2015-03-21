@@ -1,6 +1,6 @@
 * [Tutorial](tutorial)
-* [Settings](settings)
 * [Installation](installation)
+* [Settings](settings)
 * [Searching](searching)
 * [Stemming](stemming)
 * [RunningTheIndexer](running-the-indexer)
