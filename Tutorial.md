@@ -1,3 +1,5 @@
+_Tutorial for applying Djapian on example application_
+
 ## Introduction
 
 Djapian provides simple way to apply full-text search to your exist applications and new ones. It has django-inspired style of API with flexible customizations of indexation and searching.
